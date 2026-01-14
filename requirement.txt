@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langgraph
+psycopg2-binary
+pgvector
+python-dotenv
+pandas
+openpyxl
+python-docx
+pypdf
+tiktoken
